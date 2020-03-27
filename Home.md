@@ -1,2 +1,2 @@
 # Bienvenue sur ce repository!
-Il s'agit d'un exercice, aucune donnée exacte.
+Il s'agit d'un essai, aucune donnée exacte.
